@@ -1,0 +1,45 @@
+YASHRAJ TOURS AND TRAVELS - SETUP GUIDE
+
+STEP 1: Check your details
+  Open config.js in Notepad. Phone, WhatsApp and email are already filled.
+  Change the address and add route prices if you like. Save.
+
+STEP 2: Add car photos (use your own photos)
+  Put them in the "images" folder with exactly these names:
+    dzire.jpg  ertiga.jpg  rumion.jpg  innova-crysta.jpg
+  Until then a simple car drawing is shown.
+
+STEP 3: Receive bookings (free, needs a Google account)
+  Use the account yashdingar1784@gmail.com.
+  1. Create a new Google Sheet, e.g. "Yashraj Bookings".
+  2. Menu: Extensions > Apps Script.
+  3. Delete what is there. Paste everything from google-sheet-code.gs.
+  4. Change CHANGE-ME to your own secret PIN (8+ characters). Save.
+  5. Deploy > New deployment > type "Web app".
+       Execute as: Me
+       Who has access: Anyone
+  6. Allow the permissions Google asks for (it is your own script).
+  7. Copy the web app link (ends with /exec).
+  8. Paste it in config.js as sheetUrl. Save.
+  If you change the script later: Deploy > Manage deployments > Edit >
+  New version.
+  Until this step is done, bookings are sent to you only by WhatsApp.
+
+STEP 4: Put the website online
+  Unzip, then upload the whole folder to any web hosting. A free option is
+  Netlify (app.netlify.com/drop): drag the folder onto the page and
+  sign in to keep the site.
+  After any change to config.js or photos, upload the folder again.
+
+STEP 5: Test
+  Make one booking from your phone. Open yoursite/owner.html, enter the
+  PIN and check the booking appears and the email arrives.
+
+DAILY USE
+  Open owner.html, enter PIN, see bookings, Call or WhatsApp the
+  customer, set status to Confirmed / Completed / Cancelled.
+  You get an email for each new booking (check Spam the first time).
+  Press Refresh to see new bookings. All bookings are also in your
+  Google Sheet.
+
+Do not put your PIN in config.js and do not share the Google Sheet publicly.
